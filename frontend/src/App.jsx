@@ -14,7 +14,10 @@ import {
   Menu,
   X,
 } from 'lucide-react'
-const API_BASE_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:5001";
+
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL ||
+  "https://careerlens-ai-job-agent.onrender.com";
 
 const features = [
   {
